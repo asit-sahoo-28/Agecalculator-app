@@ -1,0 +1,130 @@
+.container {
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  background: #f0f8ff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 1.8rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+input[type="date"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #1a2b48;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #314e77;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.result {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* 🔹 Tablets (landscape & portrait) */
+@media (max-width: 768px) {
+  .container {
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 10px 16px;
+  }
+
+  input[type="date"] {
+    font-size: 15px;
+    padding: 9px;
+  }
+}
+
+/* 🔹 Mobile (small screens) */
+@media (max-width: 500px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  input[type="date"] {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .result {
+    font-size: 16px;
+  }
+}
+
+/* 🔹 Extra small phones (like iPhone SE) */
+@media (max-width: 360px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  button {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  input[type="date"] {
+    font-size: 13px;
+    padding: 7px;
+  }
+
+  .result {
+    font-size: 15px;
+  }
+}
